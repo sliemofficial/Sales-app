@@ -1,5 +1,5 @@
 // Service worker: lets the app open with no internet, and automatically pulls fresh versions when online.
-const BUILD = '2e8cf6f4';
+const BUILD = '3e8828ec';
 const CACHE = 'sales-app-' + BUILD;
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 // Append ?v=BUILD on install fetches so GitHub Pages' 10-minute CDN cache can never serve stale HTML into a new cache.
